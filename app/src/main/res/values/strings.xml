@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">夜里听书</string>
+    <string name="nav_bookshelf">书架</string>
+    <string name="nav_reader">听书</string>
+    <string name="nav_toc">目录</string>
+    <string name="nav_settings">设置</string>
+
+    <string name="notification_channel_name">夜间听书播放控制</string>
+    <string name="notification_channel_desc">显示当前朗读进度、睡眠定时以及播放控制按钮</string>
+    <string name="action_play">播放</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_prev_sentence">上一句</string>
+    <string name="action_next_sentence">下一句</string>
+    <string name="action_prev_chapter">上一章</string>
+    <string name="action_next_chapter">下一章</string>
+
+    <string name="import_books">导入书籍</string>
+    <string name="import_hint">支持 TXT、EPUB 格式，可一次选择多本，仅保存在手机本地</string>
+    <string name="empty_bookshelf_title">书架还是空的</string>
+    <string name="empty_bookshelf_desc">点击下方按钮，从手机选择 TXT 或 EPUB 文件导入。\n所有内容仅保存在本地，不联网、无广告。</string>
+
+    <string name="tts_missing_title">未检测到可用的中文语音</string>
+    <string name="tts_missing_desc">当前手机的文字转语音引擎没有安装或未启用中文语音包，暂时无法朗读。请打开系统设置下载或选择中文语音。</string>
+    <string name="open_tts_settings">打开文字转语音设置</string>
+
+    <string name="sleep_timer">睡眠定时</string>
+    <string name="sleep_timer_end_chapter">听完本章停止</string>
+    <string name="sleep_timer_off">不定时</string>
+    <string name="sleep_timer_cancel_hint">点一下取消</string>
+
+    <string name="cd_back">返回</string>
+    <string name="cd_search">全文搜索</string>
+    <string name="cd_add_bookmark">添加书签</string>
+    <string name="cd_sleep_timer">睡眠定时</string>
+    <string name="cd_play_pause">播放或暂停</string>
+    <string name="cd_prev_sentence">上一句</string>
+    <string name="cd_next_sentence">下一句</string>
+    <string name="cd_prev_chapter">上一章</string>
+    <string name="cd_next_chapter">下一章</string>
+    <string name="cd_delete">删除</string>
+    <string name="cd_edit">编辑</string>
+    <string name="cd_clear">清除</string>
+    <string name="cd_book_icon">书籍</string>
+    <string name="cd_speed">语速调节</string>
+</resources>

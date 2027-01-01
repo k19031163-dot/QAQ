@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night_bg">#FF0B1020</color>
+    <color name="night_surface">#FF131A2E</color>
+    <color name="warm_text">#FFD8D2C4</color>
+    <color name="moon_yellow">#FFE8C87A</color>
+    <color name="launcher_bg">#FF0D1424</color>
+</resources>

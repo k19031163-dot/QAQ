@@ -1,0 +1,6 @@
+{
+  "name": "夜里听书",
+  "description": "护眼深色夜间本地听书应用，支持导入 TXT/EPUB 并使用系统中文语音朗读、后台播放、断点续听与睡眠定时。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
