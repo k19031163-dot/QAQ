@@ -21,13 +21,22 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Restore debug.keystore from base64
+      - name: Restore or generate debug.keystore
         run: |
           if [ -f debug.keystore.base64 ]; then
-            base64 --decode debug.keystore.base64 > debug.keystore
+            echo "Found debug.keystore.base64, decoding..."
+            tr -d '\r\n ' < debug.keystore.base64 | base64 -d > debug.keystore
           else
-            echo "::error::debug.keystore.base64 not found"
-            exit 1
+            echo "::warning::debug.keystore.base64 not found, generating a standard debug.keystore for this build."
+            keytool -genkeypair -v \
+              -keystore debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
           fi
 
       - name: Make gradlew executable
